@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Book Facility</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h2>Book a Facility</h2>
+
+<form action="/add_booking" method="POST">
+
+<input type="text" name="user_name" placeholder="Your Name" required>
+
+<select name="facility">
+
+<option>Football Ground</option>
+<option>Tennis Court</option>
+<option>Badminton Court</option>
+<option>Swimming Pool</option>
+
+</select>
+
+<input type="date" name="date" required>
+
+<input type="text" name="time_slot" placeholder="Time Slot (6PM-7PM)" required>
+
+<input type="number" name="duration" placeholder="Duration (hours)" required>
+
+<button type="submit">Book Now</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
